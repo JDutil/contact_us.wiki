@@ -1,1 +1,1 @@
-Welcome to the contact_us wiki! Hello from BugHunter 👍 
+Need more documentation? Ask for an update to the README.
